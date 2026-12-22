@@ -99,24 +99,26 @@ fokus berada di dalam kolom input.
 
 Deployment berjalan otomatis melalui GitHub Actions — tidak menggunakan Vercel maupun Netlify.
 
+Repository: **[evanpryg/ide-ds-evan](https://github.com/evanpryg/ide-ds-evan)**
+Situs: **https://evanpryg.github.io/ide-ds-evan/**
+
 ### Langkah sekali saja
 
-1. **Buat repository di GitHub** dan unggah proyek ini:
+1. **Aktifkan GitHub Pages**: buka repository → **Settings** → **Pages** →
+   pada **Source**, pilih **GitHub Actions**. Langkah ini hanya perlu dilakukan satu kali;
+   tanpanya workflow akan gagal pada tahap *Deploy*.
 
-   ```bash
-   git init
-   git add .
-   git commit -m "TO HELP pitch deck"
-   git branch -M main
-   git remote add origin https://github.com/<username>/<nama-repo>.git
-   git push -u origin main
-   ```
+2. Selesai. Setiap `push` ke branch `main` memicu build dan deploy otomatis.
 
-2. **Aktifkan GitHub Pages**: buka repository → **Settings** → **Pages** →
-   pada **Source**, pilih **GitHub Actions**.
+### Memperbarui presentasi
 
-3. Selesai. Setiap `push` ke branch `main` akan memicu build dan deploy otomatis.
-   Situs tersedia di `https://<username>.github.io/<nama-repo>/`.
+```bash
+git add .
+git commit -m "perbarui slide"
+git push
+```
+
+Proses build berjalan di GitHub Actions dan dapat dipantau pada tab **Actions**.
 
 ### Base path otomatis
 
