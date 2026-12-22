@@ -44,6 +44,12 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # Turns GitHub Pages on for the repository if it is not enabled yet,
+          # so a fresh clone deploys without anyone visiting Settings first.
+          # If the token is not allowed to do that, enable it by hand:
+          # Settings -> Pages -> Source: GitHub Actions.
+          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
