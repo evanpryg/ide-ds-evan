@@ -21,7 +21,7 @@ const PILLARS = [
   },
 ]
 
-export function S04Solution() {
+export function S05Solution() {
   return (
     <SlideRoot tone="navy">
       {/* Photographic field on the right, fading into the navy surface */}
@@ -34,7 +34,7 @@ export function S04Solution() {
       <div className="relative z-10 flex size-full items-center gap-14 px-[80px] py-[56px]">
         <div className="flex-1">
           <Eyebrow className="mb-5" accent="text-accent">
-            03 · Our Solution
+            04 · Our Solution
           </Eyebrow>
 
           <h2 className="text-display text-[62px] text-white">

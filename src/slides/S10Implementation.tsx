@@ -46,13 +46,13 @@ const INDICATORS = [
   'Peluang kerja yang tercipta',
 ]
 
-export function S09Implementation() {
+export function S10Implementation() {
   return (
     <SlideRoot tone="light">
       <div className="flex size-full flex-col px-[80px] pt-[56px] pb-[46px]">
         <div className="flex items-end justify-between">
           <div>
-            <Eyebrow className="mb-4">08 · Implementation Strategy</Eyebrow>
+            <Eyebrow className="mb-4">09 · Implementation Strategy</Eyebrow>
             <Headline className="text-navy" size="md">
               From Idea to Real Impact.
             </Headline>

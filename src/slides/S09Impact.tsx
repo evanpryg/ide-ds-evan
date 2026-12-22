@@ -32,7 +32,7 @@ const SDGS = [
   { code: '11', label: 'Sustainable Cities\n& Communities', color: '#FD9D24' },
 ]
 
-export function S08Impact() {
+export function S09Impact() {
   return (
     <SlideRoot tone="photo">
       <Photo name="impactLocalEconomy" className="absolute inset-0 size-full" />
@@ -44,7 +44,7 @@ export function S08Impact() {
           {/* Narrative column ------------------------------------------- */}
           <div className="flex flex-1 flex-col">
             <Eyebrow className="mb-4" accent="text-accent">
-              07 · Expected Impact
+              08 · Expected Impact
             </Eyebrow>
             <Headline className="text-white" size="md">
               Creating Impact

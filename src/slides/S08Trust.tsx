@@ -25,7 +25,7 @@ const MECHANISMS = [
   },
 ]
 
-export function S07Trust() {
+export function S08Trust() {
   return (
     <SlideRoot tone="light">
       <div className="flex size-full">
@@ -48,7 +48,7 @@ export function S07Trust() {
 
         {/* Mechanisms ----------------------------------------------------- */}
         <div className="flex flex-1 flex-col px-[62px] pt-[62px] pb-[46px]">
-          <Eyebrow className="mb-4">06 · Trust &amp; Safety</Eyebrow>
+          <Eyebrow className="mb-4">07 · Trust &amp; Safety</Eyebrow>
           <Headline className="text-navy" size="sm">
             Making Every Connection Safer.
           </Headline>

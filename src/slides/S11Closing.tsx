@@ -2,7 +2,7 @@ import { Photo } from '../components/Photo'
 import { BrandLockup } from '../components/Brand'
 import { PhotoCaption, SlideRoot } from '../components/Slide'
 
-export function S10Closing() {
+export function S11Closing() {
   return (
     <SlideRoot tone="photo">
       <Photo name="closing" className="absolute inset-0 size-full" />

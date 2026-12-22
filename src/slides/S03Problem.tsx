@@ -33,13 +33,13 @@ const SIDES = [
   },
 ]
 
-export function S02Problem() {
+export function S03Problem() {
   return (
     <SlideRoot tone="light">
       <div className="flex size-full flex-col px-[80px] pt-[60px] pb-[52px]">
         <div className="flex items-end justify-between">
           <div>
-            <Eyebrow className="mb-4">01 · The Problem</Eyebrow>
+            <Eyebrow className="mb-4">02 · The Problem</Eyebrow>
             <Headline className="text-navy" size="lg">
               Two Sides, One Problem.
             </Headline>

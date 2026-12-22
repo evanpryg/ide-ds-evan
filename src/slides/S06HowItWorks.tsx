@@ -58,13 +58,13 @@ const JOURNEYS: Journey[] = [
   },
 ]
 
-export function S05HowItWorks() {
+export function S06HowItWorks() {
   return (
     <SlideRoot tone="light">
       <div className="flex size-full flex-col px-[80px] pt-[54px] pb-[46px]">
         <div className="flex items-end justify-between">
           <div>
-            <Eyebrow className="mb-4">04 · How It Works</Eyebrow>
+            <Eyebrow className="mb-4">05 · How It Works</Eyebrow>
             <Headline className="text-navy" size="md">
               Simple. Connected. Empowering.
             </Headline>

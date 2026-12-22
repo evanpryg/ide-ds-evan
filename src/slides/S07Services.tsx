@@ -20,14 +20,14 @@ const SERVICES: Service[] = [
   { icon: Wrench, title: 'Repair & Maintenance', examples: 'Servis AC · Listrik · Ledeng · Elektronik', photo: 'serviceRepair' },
 ]
 
-export function S06Services() {
+export function S07Services() {
   return (
     <SlideRoot tone="navy">
       <div className="flex size-full flex-col px-[80px] pt-[54px] pb-[46px]">
         <div className="flex items-end justify-between">
           <div>
             <Eyebrow className="mb-4" accent="text-accent">
-              05 · Our Services
+              06 · Our Services
             </Eyebrow>
             <Headline className="text-white" size="md">
               One Platform, Multiple Possibilities.

@@ -1,14 +1,15 @@
 import type { ComponentType } from 'react'
 import { S01Cover } from './S01Cover'
-import { S02Problem } from './S02Problem'
-import { S03Opportunity } from './S03Opportunity'
-import { S04Solution } from './S04Solution'
-import { S05HowItWorks } from './S05HowItWorks'
-import { S06Services } from './S06Services'
-import { S07Trust } from './S07Trust'
-import { S08Impact } from './S08Impact'
-import { S09Implementation } from './S09Implementation'
-import { S10Closing } from './S10Closing'
+import { S02Background } from './S02Background'
+import { S03Problem } from './S03Problem'
+import { S04Opportunity } from './S04Opportunity'
+import { S05Solution } from './S05Solution'
+import { S06HowItWorks } from './S06HowItWorks'
+import { S07Services } from './S07Services'
+import { S08Trust } from './S08Trust'
+import { S09Impact } from './S09Impact'
+import { S10Implementation } from './S10Implementation'
+import { S11Closing } from './S11Closing'
 
 export type SlideDefinition = {
   id: string
@@ -19,13 +20,14 @@ export type SlideDefinition = {
 
 export const SLIDES: SlideDefinition[] = [
   { id: 'cover', title: 'Cover', component: S01Cover },
-  { id: 'problem', title: 'The Problem', component: S02Problem },
-  { id: 'opportunity', title: 'The Opportunity', component: S03Opportunity },
-  { id: 'solution', title: 'Our Solution', component: S04Solution },
-  { id: 'how-it-works', title: 'How It Works', component: S05HowItWorks },
-  { id: 'services', title: 'Our Services', component: S06Services },
-  { id: 'trust', title: 'Trust & Safety', component: S07Trust },
-  { id: 'impact', title: 'Expected Impact', component: S08Impact },
-  { id: 'implementation', title: 'Implementation Strategy', component: S09Implementation },
-  { id: 'closing', title: 'Closing', component: S10Closing },
+  { id: 'background', title: 'Latar Belakang', component: S02Background },
+  { id: 'problem', title: 'The Problem', component: S03Problem },
+  { id: 'opportunity', title: 'The Opportunity', component: S04Opportunity },
+  { id: 'solution', title: 'Our Solution', component: S05Solution },
+  { id: 'how-it-works', title: 'How It Works', component: S06HowItWorks },
+  { id: 'services', title: 'Our Services', component: S07Services },
+  { id: 'trust', title: 'Trust & Safety', component: S08Trust },
+  { id: 'impact', title: 'Expected Impact', component: S09Impact },
+  { id: 'implementation', title: 'Implementation Strategy', component: S10Implementation },
+  { id: 'closing', title: 'Closing', component: S11Closing },
 ]

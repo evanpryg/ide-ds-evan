@@ -11,7 +11,7 @@ Dipresentasikan dalam program **Training of Trainers (ToT)** oleh
 **Moh. Evan Prayoga, S.Pd.** — Trainer, Training of Trainers Program.
 
 > **Catatan penting:** ini adalah presentasi **konsep dan prototipe ide**. TO HELP belum
-> merupakan platform yang beroperasi. Mockup antarmuka pada Slide 04 dibuat khusus untuk
+> merupakan platform yang beroperasi. Mockup antarmuka pada Slide 05 dibuat khusus untuk
 > presentasi ini dengan kode, bukan tangkapan layar produk mana pun.
 
 ---
@@ -21,15 +21,16 @@ Dipresentasikan dalam program **Training of Trainers (ToT)** oleh
 | # | Slide | Inti pesan |
 | --- | --- | --- |
 | 01 | Cover | Connecting People. Creating Opportunities. |
-| 02 | The Problem | Dua sisi kebutuhan yang belum terhubung |
-| 03 | The Opportunity | TO HELP sebagai jembatan antara kebutuhan dan keterampilan |
-| 04 | Our Solution | Find Help · Offer Services · Create Income |
-| 05 | How It Works | Alur Customer dan alur Helper |
-| 06 | Our Services | Enam kategori layanan awal |
-| 07 | Trust & Safety | Rancangan mekanisme kepercayaan dan keamanan |
-| 08 | Expected Impact | Dampak sosial-ekonomi dan keterkaitan SDGs |
-| 09 | Implementation Strategy | Roadmap empat fase, target Sidoarjo & Surabaya |
-| 10 | Closing | Everyone needs help. Everyone has something to offer. |
+| 02 | Latar Belakang | Data pengangguran muda, sektor informal, dan AI |
+| 03 | The Problem | Dua sisi kebutuhan yang belum terhubung |
+| 04 | The Opportunity | TO HELP sebagai jembatan antara kebutuhan dan keterampilan |
+| 05 | Our Solution | Find Help · Offer Services · Create Income |
+| 06 | How It Works | Alur Customer dan alur Helper |
+| 07 | Our Services | Enam kategori layanan awal |
+| 08 | Trust & Safety | Rancangan mekanisme kepercayaan dan keamanan |
+| 09 | Expected Impact | Dampak sosial-ekonomi dan keterkaitan SDGs |
+| 10 | Implementation Strategy | Roadmap empat fase, target Sidoarjo & Surabaya |
+| 11 | Closing | Everyone needs help. Everyone has something to offer. |
 
 ---
 
@@ -84,7 +85,7 @@ Buka `http://localhost:5173` di browser.
 | `←` / `Page Up` | Slide sebelumnya |
 | `Home` | Slide pertama |
 | `End` | Slide terakhir |
-| `1` – `9`, `0` | Lompat ke slide 1–9 dan 10 |
+| `1` – `9`, `0` | Lompat ke slide 1–10 (slide 11 dengan `End`) |
 | `O` | Buka / tutup daftar slide (overview) |
 | `F` | Masuk / keluar mode layar penuh |
 | `Esc` | Tutup daftar slide |
@@ -160,7 +161,7 @@ tanpa diproses Jekyll.
 │   │   └── SlideThumb.tsx         # Thumbnail live untuk overview
 │   ├── data/photos.ts             # Registry foto: berkas, alt, fotografer, sumber
 │   ├── hooks/useDeckNavigation.ts # Navigasi, pintasan keyboard, fullscreen
-│   ├── slides/                    # S01Cover.tsx … S10Closing.tsx + index.ts
+│   ├── slides/                    # S01Cover.tsx … S11Closing.tsx + index.ts
 │   ├── index.css                  # Design tokens Tailwind + utilitas kustom
 │   └── App.tsx
 ├── PHOTO_CREDITS.md               # Atribusi seluruh foto (dihasilkan otomatis)
@@ -204,6 +205,17 @@ Mengganti sebuah foto:
 1. Letakkan berkas baru di `public/images/`.
 2. Perbarui entri terkait di `src/data/photos.ts` (berkas, alt, fotografer, id sumber).
 3. Jalankan `npm run credits`.
+
+---
+
+## Sumber data (Slide 02)
+
+| Angka | Sumber |
+| --- | --- |
+| TPT menurut umur, TPT nasional, sektor informal | [BPS, Keadaan Ketenagakerjaan Indonesia Agustus 2026, BRS No. 113/11/Th. XXIX](https://cdn.gnfi.net/goodstats/uploads/publications/files/2026/11/10/kondisi-ketenagakerjaan-indonesia-agustus-2026-YZBKHV4BWW.pdf) (salinan di GNFI) |
+| TPT Sidoarjo | BPS Kab. Sidoarjo, [dikutip Suara Desa](https://suaradesa.co/daerah/pengangguran-sidoarjo-turun-jadi-542-persen-35-persen-pekerja-masih-di-sektor-informal/) (belum dicek ke dokumen asli BPS) |
+| 170 juta / 92 juta pekerjaan hingga 2030 | [WEF, Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/) |
+| 6,1% pekerjaan usia 15–29 paling terpapar AI | [ILO, Global Employment Trends for Youth 2026](https://www.ilo.org/sites/default/files/2026-08/9789220437612_PDFA_Web_ENG.pdf) |
 
 ---
 

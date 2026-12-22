@@ -67,13 +67,13 @@ function Connector({ flip = false }: { flip?: boolean }) {
   )
 }
 
-export function S03Opportunity() {
+export function S04Opportunity() {
   return (
     <SlideRoot tone="light">
       <div className="flex size-full flex-col px-[80px] pt-[60px] pb-[54px]">
         <div className="flex items-end justify-between">
           <div>
-            <Eyebrow className="mb-4">02 · The Opportunity</Eyebrow>
+            <Eyebrow className="mb-4">03 · The Opportunity</Eyebrow>
             <Headline className="text-navy" size="lg">
               What If We Connect Them?
             </Headline>
